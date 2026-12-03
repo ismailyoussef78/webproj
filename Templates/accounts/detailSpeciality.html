@@ -1,0 +1,9 @@
+<h1>{{ spec }}</h1>
+<h2>Doctors</h2>
+<ul>
+  {% for d in doctors %}
+    <li>{{ d }}</li>
+  {% empty %}
+    <li>No doctors in this speciality.</li>
+  {% endfor %}
+</ul>
