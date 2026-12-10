@@ -1,3 +1,4 @@
+
 from django.db import models
 from django.contrib.auth.models import AbstractUser
 from django.core.validators import MinLengthValidator, MaxLengthValidator, RegexValidator
@@ -27,7 +28,7 @@ class Speciality(models.Model):
         verbose_name = "Speciality"
         verbose_name_plural = "Specialities"
 
-    def str(self):
+    def __str__(self):
         return self.name
 
 
@@ -61,4 +62,5 @@ class Patient(User):
     updated_at = models.DateTimeField(auto_now=True)
     class Meta:
         verbose_name = "Patient"
-        verbose_name_plural = "Patients"    
+        verbose_name_plural = "Patients"
+
